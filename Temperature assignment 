@@ -1,0 +1,28 @@
+#include <iostream> // Needed for input/output operations (cin, cout)
+#include <iomanip>  // Needed for setting output precision (setprecision, fixed)
+
+int main() {
+    double celsius; // Declare a variable to store the temperature in Celsius
+
+    // 1. Ask the user to input a temperature in Celsius.
+    std::cout << "Please enter the temperature in Celsius: ";
+    std::cin >> celsius; // Read the user's input
+
+    // 2. Convert it to Fahrenheit using the formula: F=(C*1.8)+32.
+    double fahrenheit = (celsius * 1.8) + 32;
+
+    // 3. Output the result.
+    // Using std::fixed and std::setprecision(2) to display Fahrenheit with two decimal places.
+    std::cout << std::fixed << std::setprecision(2);
+    std::cout << "The temperature in Fahrenheit is: " << fahrenheit << "F" << std::endl;
+
+    // 4. Bonus: If the temperature is below 0°C, print "Freezing!".
+    //    If it's above 30°C, print "Hot!".
+    if (celsius < 0) {
+        std::cout << "Freezing!" << std::endl;
+    } else if (celsius > 30) {
+        std::cout << "Hot!" << std::endl;
+    }
+
+    return 0; // Indicate that the program finished successfully
+}
